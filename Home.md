@@ -17,7 +17,7 @@ First a quick intro: in order to use the parser there are three prerequisites:
 
 1. A field named ReadBuffer of type Dictionary<string,string> needs to exist in the script, along with two constant characters, D_D_DELIM and ID_D_DELIM.
 2. The methods Disassemble(string) and Assemble(string[,]) need to be pasted into the script.
-3. This parser takes only strings as input. However, most primitive data types have a ToString() method which can be used to convert from primitive to string, along with Convert.[primitive box class]() available for converting back.
+3. This parser takes only strings as input. However, most primitive data types have a ToString() method which can be used to convert from primitive to string, along with Convert.{insert primitive box class here}() available for converting back.
 
 ## Methods
 
